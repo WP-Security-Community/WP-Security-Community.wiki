@@ -19,7 +19,7 @@ How this works:
 If you add "?author=1" after your domain in the address bar, this will result in a redirect that return an address like "domain/author/username".
 
 How to block this: 
-We can prevent this by stopping user enumeration. You can accomplish this by adding following rewrite rule to your .htaccess file
+We can prevent this by stopping user enumeration. You can accomplish this by adding following rewrite rule to your .htaccess file:
 
 RewriteCond %{REQUEST_URI} !^/wp-admin [NC]  
 RewriteCond %{QUERY_STRING} author=\d  
