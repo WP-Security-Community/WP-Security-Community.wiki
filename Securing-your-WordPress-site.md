@@ -11,7 +11,8 @@ After you've installed a new WordPress site, you'll want to look into securing y
 
 ## Security risks in a default installation (and how to tackle them)
 
-**Author Pages**
+**Author Pages**   
+
 By default, author pages are enabled in WordPress. Sadly though, this functionality can be abused to do user enumeration. This results in anyone with malicious intent to acquire the usernames.
 
 How this works: 
