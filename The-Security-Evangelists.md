@@ -1,6 +1,6 @@
 On this page you can find a short bio on the team members and how to get in touch with us. 
 
-## Team-members
+## Security Evangelists
 
 ### Brecht Ryckaert
 Brecht Ryckaert is a WordPress security enthousiast from Belgium. 
