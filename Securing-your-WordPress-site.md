@@ -21,6 +21,6 @@ If you add "?author=1" after your domain in the address bar, this will result in
 How to block this: 
 We can prevent this by stopping user enumeration. You can accomplish this by adding following rewrite rule to your .htaccess file
 
-`#Stop username enumeration RewriteCond %{REQUEST_URI} !^/wp-admin [NC]  
+#Stop username enumeration RewriteCond %{REQUEST_URI} !^/wp-admin [NC]  
 RewriteCond %{QUERY_STRING} author=\d  
-RewriteRule ^ /? [L,R=301]`
+RewriteRule ^ /? [L,R=301]
