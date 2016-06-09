@@ -1,5 +1,7 @@
 After you've installed a new WordPress site, you'll want to look into securing your new site. In this guide, we'd like to guide you through the necessary steps of securing this site.
 
+First and foremost, you should implement every single measure listed in the official information at [http://codex.wordpress.org/Hardening_WordPress](http://codex.wordpress.org/Hardening_WordPress). The information listed below will extend these measures to make sure your WordPress site is secured even more.
+
 ## Things to do in WordPress
 
 
