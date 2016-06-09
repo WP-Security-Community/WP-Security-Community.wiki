@@ -41,7 +41,7 @@ If you add "?author=1" after your domain in the address bar, this will result in
 `http://yourdomain.com/?author=1` will redirect towards `http://yourdomain.com/author/administrator`.  
 This example show what the output would be if the username linked to user 1 would be administrator. 
 
-**How to block this:**
+**How to block this:**  
 We can prevent this by stopping user enumeration. You can accomplish this by adding following rewrite rule to your .htaccess file:
 
 `RewriteCond %{REQUEST_URI} !^/wp-admin [NC]`  
