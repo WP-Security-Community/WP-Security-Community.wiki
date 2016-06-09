@@ -54,6 +54,16 @@ By default there are no PHP files within /wp-content/uploads. To avoid malicious
 
 `RewriteRule ^wp\-content/uploads/.*\.(?:php[1-6]?|pht|phtml?)$ - [NC,F]`
 
+### Prevent PHP-execution in wp-content/uploads
+
+When hackers succeed in gaining access, they'll often upload malicious scripts to the wp-content/uploads folder. They will then perform a request to this file (either a GET or a POST request) to perform further abuse (for example via spamming scripts) or to gain access again once a prior hack has been cleared (for example when used as a backdoor). 
+
+We can prevent the execution of these PHP-files by adding a separate .htaccess file in the wp-content/uploads folder. This .htaccess should contain following rules:  
+
+`<Files *.php>`  
+`deny from all`  
+`</Files>`
+
 
 ## Tweaking your server configuration
 
