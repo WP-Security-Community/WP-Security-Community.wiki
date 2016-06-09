@@ -27,8 +27,8 @@ How to block XML-RPC:
 Add this to your .htaccess to block requests to XML-RPC  
 `RewriteRule ^xmlrpc.php$ "http://0.0.0.0/" [R=301,L]`
 
-Added note:  
-I choose to use this tweak over (for example) the [Disable XML-RPC plugin](https://wordpress.org/plugins/disable-xml-rpc/), as WPscan was still able to see XML-RPC as active with this plugin active. This was resolved by adding the rewriterule above to my .htaccess.
+_Added note:  _
+_I choose to use this tweak over (for example) the [Disable XML-RPC plugin](https://wordpress.org/plugins/disable-xml-rpc/), as WPscan was still able to see XML-RPC as active with this plugin active. This was resolved by adding the rewriterule above to my .htaccess._
 
 ## Tweaking your server configuration
 
