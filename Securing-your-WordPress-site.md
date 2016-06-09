@@ -24,7 +24,7 @@ Windows Live Writer
 WordPress mobile app (for iOS, Android, ...)
 
 How to block XML-RPC:  
-Add this to your .htaccess to block requests to XML-RPC
+Add this to your .htaccess to block requests to XML-RPC  
 `RewriteRule ^xmlrpc.php$ "http://0.0.0.0/" [R=301,L]`
 
 Added note:  
