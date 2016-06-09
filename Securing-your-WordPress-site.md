@@ -48,5 +48,12 @@ We can prevent this by stopping user enumeration. You can accomplish this by add
 `RewriteCond %{QUERY_STRING} author=\d`  
 `RewriteRule ^ /? [L,R=301]`
 
+### Blocking PHP-Uploads to /wp-content/uploads/
+
+By default there are no PHP files within /wp-content/uploads. To avoid malicious code in the upload directory we filter all content with php-like extensions.
+
+`RewriteRule ^wp\-content/uploads/.*\.(?:php[1-6]?|pht|phtml?)$ - [NC,F]`
+
+
 ## Tweaking your server configuration
 
