@@ -7,7 +7,7 @@ First and foremost, you should implement every single measure listed in the offi
 
 ## Tweaking your security via .htaccess files
 
-**Hiding the .htaccess file**
+### Hiding the .htaccess file
 Add the following snippet to your .htaccess to ensure your .htaccess can't be accessed by anyone but the server itself.
 
 `<Files .htaccess>`  
@@ -23,8 +23,9 @@ Applications that require XML-RPC to be active:
 Windows Live Writer
 WordPress mobile app (for iOS, Android, ...)
 
-**How to block XML-RPC:  **
+**How to block XML-RPC:**
 Add this to your .htaccess to block requests to XML-RPC  
+  
 `RewriteRule ^xmlrpc.php$ "http://0.0.0.0/" [R=301,L]`
 
 _Added note:  _
