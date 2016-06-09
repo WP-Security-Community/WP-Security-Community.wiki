@@ -15,6 +15,20 @@ Add the following snippet to your .htaccess to ensure your .htaccess can't be ac
 `deny from all`  
 `</Files>`
 
+**Blocking XML-RPC Requests**
+
+Since version 3.5 of WordPress, we no longer have the option to disable the XML-RPC protocol from within the backend. Since the XML-RPC protocol is often used as a means to hack WordPress sites (you could use it to test a number of username & password combinations per request to xmlrpc.php, making this into an easy means for brute-forcing attacks), it's best to disable this by default, unless you or your client are using applications that require this functionality. 
+
+Applications that require XML-RPC to be active:  
+Windows Live Writer
+WordPress mobile app (for iOS, Android, ...)
+
+How to block XML-RPC:  
+Add this to your .htaccess to block requests to XML-RPC
+`RewriteRule ^xmlrpc.php$ "http://0.0.0.0/" [R=301,L]`
+
+Added note:  
+I choose to use this tweak over (for example) the [Disable XML-RPC plugin](https://wordpress.org/plugins/disable-xml-rpc/), as WPscan was still able to see XML-RPC as active with this plugin active. This was resolved by adding the rewriterule above to my .htaccess.
 
 ## Tweaking your server configuration
 
