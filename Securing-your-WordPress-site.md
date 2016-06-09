@@ -30,12 +30,7 @@ Add this to your .htaccess to block requests to XML-RPC:
 _Added note:  _
 _I choose to use this tweak over (for example) the [Disable XML-RPC plugin](https://wordpress.org/plugins/disable-xml-rpc/), as WPscan was still able to see XML-RPC as active with this plugin active during a penetration test. This was resolved by adding the rewriterule above to my .htaccess._
 
-## Tweaking your server configuration
-
-
-## Security risks in a default installation (and how to tackle them)
-
-**Author Pages**   
+### Author Pages
 
 By default, author pages are enabled in WordPress. Sadly though, this functionality can be abused to do user enumeration. This results in anyone with malicious intent to acquire the usernames.
 
@@ -48,3 +43,6 @@ We can prevent this by stopping user enumeration. You can accomplish this by add
 `RewriteCond %{REQUEST_URI} !^/wp-admin [NC]`  
 `RewriteCond %{QUERY_STRING} author=\d`  
 `RewriteRule ^ /? [L,R=301]`
+
+## Tweaking your server configuration
+
