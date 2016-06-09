@@ -34,10 +34,10 @@ _I choose to use this tweak over (for example) the [Disable XML-RPC plugin](http
 
 By default, author pages are enabled in WordPress. Sadly though, this functionality can be abused to do user enumeration. This results in anyone with malicious intent to acquire the usernames.
 
-How this works:  
+**How this works:**  
 If you add "?author=1" after your domain in the address bar, this will result in a redirect that return an address like "domain/author/username".
 
-How to block this: 
+**How to block this:**
 We can prevent this by stopping user enumeration. You can accomplish this by adding following rewrite rule to your .htaccess file:
 
 `RewriteCond %{REQUEST_URI} !^/wp-admin [NC]`  
