@@ -8,9 +8,9 @@ After you've installed a new WordPress site, you'll want to look into securing y
 **Hiding the .htaccess file**
 Add the following snippet to your .htaccess to ensure your .htaccess can't be accessed by anyone but the server itself.
 
-`<Files .htaccess>`
-`order allow,deny`
-`deny from all`
+`<Files .htaccess>`  
+`order allow,deny`  
+`deny from all`  
 `</Files>`
 
 
