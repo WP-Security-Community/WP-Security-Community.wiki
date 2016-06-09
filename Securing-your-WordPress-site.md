@@ -19,8 +19,8 @@ Add the following snippet to your .htaccess to ensure your .htaccess can't be ac
 
 Since version 3.5 of WordPress, we no longer have the option to disable the XML-RPC protocol from within the backend. Since the XML-RPC protocol is often used as a means to hack WordPress sites (you could use it to test a number of username & password combinations per request to xmlrpc.php, making this into an easy means for brute-forcing attacks), it's best to disable this by default, unless you or your client are using applications that require this functionality. 
 
-Applications that require XML-RPC to be active:  
-Windows Live Writer
+**Applications that require XML-RPC to be active:**  
+Windows Live Writer  
 WordPress mobile app (for iOS, Android, ...)
 
 **How to block XML-RPC:**  
