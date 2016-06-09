@@ -23,7 +23,7 @@ Add the following snippet to your .htaccess to ensure your .htaccess can't be ac
 
 By default, author pages are enabled in WordPress. Sadly though, this functionality can be abused to do user enumeration. This results in anyone with malicious intent to acquire the usernames.
 
-How this works: 
+How this works:  
 If you add "?author=1" after your domain in the address bar, this will result in a redirect that return an address like "domain/author/username".
 
 How to block this: 
